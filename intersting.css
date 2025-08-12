@@ -1,0 +1,22 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Arial';
+}
+header{
+    display: flex;
+    background-color: aqua;
+    width: 1000px;
+    height: 90px;
+    justify-content: space-between;
+}
+
+ul{
+ list-style: none;
+ display:flex;
+}
+.wix-div{
+    display: flex;
+}
+.login-div{
+    display: flex;
+}
